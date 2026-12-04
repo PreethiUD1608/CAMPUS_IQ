@@ -1,0 +1,3 @@
+export function AnimatedBackground() {
+  return <div className="ambient" aria-hidden="true"><div className="ambient__top-light" /><div className="ambient__bottom-glow" /><svg className="ambient__rings" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="url(#ringStroke)"><circle cx="1110" cy="730" r="150" /><circle cx="1110" cy="730" r="210" /><circle cx="1110" cy="730" r="270" /><circle cx="1110" cy="730" r="330" /><circle cx="1110" cy="730" r="390" /></g><defs><radialGradient id="ringStroke"><stop stopColor="#F26B1D" stopOpacity=".28" /><stop offset="1" stopColor="#F26B1D" stopOpacity="0" /></radialGradient></defs></svg><div className="ambient__stars" /></div>
+}
